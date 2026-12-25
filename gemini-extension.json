@@ -1,0 +1,11 @@
+{
+  "name": "pulsus-explore",
+  "version": "1.0.0",
+  "description": "Pulsus Explore: organisational health of banks, credit unions, insurers, hospitals and government agencies, from public regulatory data. Free and read-only; no sign-in.",
+  "mcpServers": {
+    "pulsus-explore": {
+      "httpUrl": "https://explore.pulsus.tech/mcp/gemini"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
