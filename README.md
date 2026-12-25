@@ -7,7 +7,7 @@ This extension connects Gemini CLI to Pulsus Explore. It is free, needs no sign-
 ## Install
 
 ```sh
-gemini extensions install https://github.com/n1kk1andie/Pulsus-Explore-Gemini-
+gemini extensions install https://github.com/n1kk1andie/Pulsus-Explore-Gemini
 ```
 
 Or add the connector on its own:
